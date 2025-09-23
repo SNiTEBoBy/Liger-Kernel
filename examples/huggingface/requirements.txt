@@ -1,4 +1,4 @@
-transformers==4.45.2
+transformers==4.53.0
 trl
 liger-kernel
 triton
